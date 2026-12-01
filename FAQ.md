@@ -16,7 +16,7 @@ The model knows 16 breeds and says "unsure" rather than guessing wrong. Pick the
 The printed 20 cm marker was missing, tilted or too small. Use the *Print the marker* link, and hold the marker flat next to the animal.
 
 **I don't get phone notifications.**
-Turn them on in *Reminders*, and allow notifications when your browser asks. On iPhone, add the site to your home screen first. The site checks for due reminders every 5 minutes.
+Turn them on in *Reminders*, and allow notifications when your browser asks. On iPhone, add the site to your home screen first. The site checks for due reminders every minute, so a notification arrives within about a minute of the due time.
 
 **Who can see my photos?**
 Only you. Photos are stored only if you agree, and the database itself blocks other users. Reviewers see a result only if you allowed review.
