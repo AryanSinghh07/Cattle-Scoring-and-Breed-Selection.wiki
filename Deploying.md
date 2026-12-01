@@ -7,7 +7,7 @@ All parts run on free plans (**₹0**, no card).
 | Website | **Netlify** | Connected to GitHub. `netlify.toml` builds `web/` with the Next.js plugin. Pull requests get a deploy preview. |
 | API | **Modal** | GitHub Actions builds the Docker image and pushes it to GitHub Container Registry ([api-image.yml](https://github.com/AryanSinghh07/Cattle-Scoring-and-Breed-Selection/blob/main/.github/workflows/api-image.yml)). Then run `modal deploy api/modal_app.py`, with `ALLOWED_ORIGINS` set to the website addresses. |
 | Database, sign-in, photos | **Supabase** | Migrations are in `supabase/migrations`; see [supabase/README.md](https://github.com/AryanSinghh07/Cattle-Scoring-and-Breed-Selection/blob/main/supabase/README.md). |
-| Phone notifications | Supabase Edge Function `send-push` + Cron every 5 minutes | [docs/push-setup.md](https://github.com/AryanSinghh07/Cattle-Scoring-and-Breed-Selection/blob/main/docs/push-setup.md) |
+| Phone notifications | Supabase Edge Function `send-push` + Cron every minute | [docs/push-setup.md](https://github.com/AryanSinghh07/Cattle-Scoring-and-Breed-Selection/blob/main/docs/push-setup.md) |
 | Deleting accounts after 30 days | Supabase Edge Function `purge-accounts` + Cron once a day | [docs/account-deletion.md](https://github.com/AryanSinghh07/Cattle-Scoring-and-Breed-Selection/blob/main/docs/account-deletion.md) |
 
 ## Website environment variables (Netlify)
