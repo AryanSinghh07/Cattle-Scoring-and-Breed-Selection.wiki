@@ -7,9 +7,9 @@
 | **Photo analysis** | Points clicked by hand | **Automatic** points, ArUco marker | **Live camera guide**, draggable points | Per-species detection |
 | **Body condition** | Old analyzer (8 bugs) | **BCS v2** (1–5, beta) | BCS v2 + farmer/expert view + **human review** | Species-specific scales |
 | **Breed** | Info pages | **16-breed model** | Same model + **28-breed guide** | Breeds of the new animals |
-| **Accounts** | — | Database, private storage | Sign-in, my animals, history | ✓ |
+| **Accounts** | — | Database, private storage | Sign-in, my animals, history, farm summary, username and address, password reset, delete with 30-day recovery | ✓ |
 | **Feeding** | — | — | **Least-cost ration** | Per species |
-| **Reminders** | — | — | 6 types, **push notifications** | ✓ |
+| **Reminders** | — | — | 6 types, **push notifications**, done history with undo | ✓ |
 | **Languages** | English | — | **English + Hindi** | More possible |
 | **Hosting** | Netlify | Modal + Supabase | Netlify + Modal + Supabase, **₹0** | ✓ |
 

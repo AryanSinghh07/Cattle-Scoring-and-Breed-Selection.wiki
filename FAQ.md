@@ -24,5 +24,14 @@ Only you. Photos are stored only if you agree, and the database itself blocks ot
 **My animal is sick.**
 Call your vet or **1962** (animal helpline). The site's health pages give first steps only.
 
+**I forgot my password.**
+On the sign-in page, tap *Forgot password?* and enter your email. Open the link we send (check spam too) and set a new password.
+
+**How do I delete my account?**
+Open *Account* and choose *Delete my account*. Your account is paused for 30 days: sign in during that time and choose *Recover my account* to get everything back. After 30 days your data is deleted for good.
+
+**I marked a reminder done by mistake.**
+Tap *Undo* in the green message that appears. Everything you've done is listed under *Done recently*.
+
 **How do I ask a question?**
-Open *Help* and use *Ask for help*. Replies show a "new reply" badge.
+Open *Help* and use *Ask for help*. You can add up to 3 photos. Replies show a "new reply" badge.

@@ -8,6 +8,7 @@ Every pull request runs these checks in GitHub Actions ([ci.yml](https://github.
 | Type check | `npm run typecheck` |
 | Reminder schedules | `npm run test:schedules` |
 | Notification texts | `npm run test:push` |
+| Account clean-up (purge-accounts file listing) | `npm run test:purge` |
 | Database rules (all migrations + security self-check in PGlite) | `npm run test:db` |
 | Browser tests (Playwright, phone + desktop, fake camera) | `npm run test:e2e` |
 | API / ML | `python -m pytest` in `api/` and `ml/` |

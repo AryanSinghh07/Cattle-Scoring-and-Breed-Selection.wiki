@@ -26,8 +26,19 @@ The breed is shown with how sure the AI is. If it is **unsure**, it shows its to
 ## 4. Save, feed and remind
 - **Sign in** to save results to *My animals* and see the score over time.
 - **Feeding**: enter the feeds you have and their prices. The site makes the cheapest daily ration that meets the animal's needs.
-- **Reminders**: feeding, vaccination, deworming, breeding and body checks, with phone notifications and "Add to calendar".
+- **Reminders**: feeding, vaccination, deworming, breeding and body checks.
+  - Turn on **Phone notifications** in Reminders to get an alert when one is due, even with the app closed. On iPhone, add the app to the Home Screen first.
+  - **Mark done** shows what's next. Tap **Undo** if it was a mistake. A one-time reminder offers **Add the next one**.
+  - **Done recently** keeps a list of what you have done and when.
 - **Health help**: signs, first steps and prevention for 18 common problems. In an emergency, call **1962**.
+- **Ask for help**: write to our team, and add up to **3 photos** (a screenshot, or a photo of your animal). Replies show a "new reply" badge.
+
+## 5. Your account
+- **My farm**: how many animals, cows and buffaloes you have, and how many of each breed.
+- **Profile**: name, an optional **username**, phone and language. You always sign in with your email.
+- **Address** (optional): village or town, district, state and PIN code, so our team can give advice that fits your area.
+- **Forgot password?** on the sign-in page sends you a link to set a new one. In Account you can also **change your password** or **change your email** (you confirm the change from both email addresses).
+- **Delete my account**: your account is paused for **30 days**. Sign in during that time and tap **Recover my account** to get everything back. After 30 days, your animals, photos, results, reminders and questions are deleted for good.
 
 ---
 
@@ -51,5 +62,14 @@ AI शरीर पर 8 बिंदु लगाता है। **हरा**
 - **चारा**: अपने चारे और उनके दाम डालें, सबसे सस्ता पूरा राशन मिलेगा।
 - **रिमाइंडर**: चारा, टीका, कृमिनाशक, गर्भाधान और जाँच, फ़ोन पर सूचना के साथ।
 - **स्वास्थ्य सहायता**: 18 आम समस्याएँ। आपात स्थिति में **1962** पर कॉल करें।
+- **मदद माँगें**: हमारी टीम को लिखें और **3 फ़ोटो** तक जोड़ें।
+- रिमाइंडर में **पूरा हुआ** दबाने पर अगली तारीख़ दिखती है, गलती हो तो **वापस लें**। **हाल में पूरे हुए** में सब काम दर्ज रहते हैं।
+
+### 5. आपका खाता
+- **मेरा फ़ार्म**: कितने पशु, गायें, भैंसें और हर नस्ल के कितने।
+- **प्रोफ़ाइल**: नाम, यूज़रनेम (वैकल्पिक), फ़ोन, भाषा। साइन इन हमेशा ईमेल से।
+- **पता** (वैकल्पिक): गाँव/कस्बा, ज़िला, राज्य, पिन कोड।
+- **पासवर्ड भूल गए?** से नया पासवर्ड बनाने का लिंक आता है। खाते में पासवर्ड और ईमेल भी बदल सकते हैं।
+- **मेरा खाता हटाएँ**: खाता **30 दिन** रुका रहता है। इस बीच साइन इन करके **मेरा खाता वापस लाएँ** चुनें तो सब वापस मिलेगा। 30 दिन बाद सारा डेटा हमेशा के लिए हट जाता है।
 
 > यह स्कोर **बीटा** है, पशु चिकित्सक की जाँच नहीं।
